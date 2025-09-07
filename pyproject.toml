@@ -46,9 +46,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/bjelkenhed/agentic-flow"
-Repository = "https://github.com/bjelkenhed/agentic-flow"
-Issues = "https://github.com/bjelkenhed/agentic-flow/issues"
+Homepage = "https://github.com/addhuman/agentic-flow"
+Repository = "https://github.com/addhuman/agentic-flow"
+Issues = "https://github.com/addhuman/agentic-flow/issues"
 
 [project.optional-dependencies]
 test = [

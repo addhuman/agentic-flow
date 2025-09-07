@@ -9,6 +9,8 @@
     "streamablehttp",
     "qwen",
     "agentic_flow",
-    "langfuse"
+    "langfuse",
+    "pyproject",
+    "PYPI"
   ]
 } 
